@@ -867,6 +867,8 @@ on post-fs-data
     mkdir /data/fonts/config 0770 system system
     # Font files copied by FontManagerService out of the APKs of preinstalled font packages.
     mkdir /data/fonts/packages 0771 system system
+    # Font files that FontManagerService installs from files the user picked.
+    mkdir /data/fonts/installed 0771 system system
 
     # Create directories to push tests to for each linker namespace.
     # Create the subdirectories in case the first test is run as root
