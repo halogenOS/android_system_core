@@ -162,6 +162,8 @@
 #define AID_CACHE 2001 /* cache access */
 #define AID_DIAG 2002  /* access to diagnostic resources */
 
+#define AID_UPDATER 2100
+
 /* The range 2900-2999 is reserved for the vendor partition */
 /* Note that the two 'OEM' ranges pre-dated the vendor partition, so they take the legacy 'OEM'
  * name. Additionally, they pre-dated passwd/group files, so there are users and groups named oem_#
